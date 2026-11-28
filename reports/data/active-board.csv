@@ -1,6 +1,6 @@
 list,rank,name,stars,delta,is_new,score,verified,category,created,pushed,url
-active,1,Devin-AXIS/deepseek-design,2098,1,0,3,1,视觉,2026-08-15T13:08:53Z,2026-11-28T03:39:35Z,https://github.com/Devin-AXIS/deepseek-design
-active,2,liguobao/ds-harness-remote,3897,11,0,3,1,终端,2026-08-14T15:33:53Z,2026-11-28T03:38:32Z,https://github.com/liguobao/ds-harness-remote
-active,3,flizzywine/dsh-tavern,1790,1,0,3,1,工作流,2026-08-16T13:07:23Z,2026-11-28T03:37:44Z,https://github.com/flizzywine/dsh-tavern
-active,4,kelai141/dsh-mobile-apk,1149,1,0,1,0,视觉,2026-08-13T23:55:34Z,2026-11-28T03:35:58Z,https://github.com/kelai141/dsh-mobile-apk
-active,5,Fei-Craft/DS-Bot,9157,14,0,1,0,工作流,2026-10-07T15:37:36Z,2026-11-28T03:35:13Z,https://github.com/Fei-Craft/DS-Bot
+active,1,BotHarness/DeepSeekBot,1096,10,0,5,1,工作流,2026-09-16T22:02:12Z,2026-11-28T14:57:23Z,https://github.com/BotHarness/DeepSeekBot
+active,2,DDDMUC/dsh-free-search,1773,17,0,3,1,其他,2026-08-14T16:42:17Z,2026-11-28T14:56:10Z,https://github.com/DDDMUC/dsh-free-search
+active,3,Fei-Craft/DS-Bot,9216,59,0,1,0,工作流,2026-10-07T15:37:36Z,2026-11-28T14:52:57Z,https://github.com/Fei-Craft/DS-Bot
+active,4,nexu-io/opengame,2771,419,0,3,1,工作流,2026-11-25T10:35:45Z,2026-11-28T14:52:23Z,https://github.com/nexu-io/opengame
+active,5,ccch1mneyyy/dsh-TUI,8379,13,0,3,1,视觉,2026-08-13T12:49:31Z,2026-11-28T14:49:45Z,https://github.com/ccch1mneyyy/dsh-TUI
