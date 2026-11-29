@@ -1,6 +1,6 @@
 list,rank,name,stars,delta,is_new,score,verified,category,created,pushed,url
-active,1,flizzywine/dsh-tavern,1807,5,0,3,1,工作流,2026-08-16T13:07:23Z,2026-11-29T14:59:27Z,https://github.com/flizzywine/dsh-tavern
-active,2,ccch1mneyyy/dsh-TUI,8418,27,0,3,1,视觉,2026-08-13T12:49:31Z,2026-11-29T14:59:20Z,https://github.com/ccch1mneyyy/dsh-TUI
-active,3,ccch1mneyyy/dsh-Go,34450,451,0,1,0,视觉,2026-10-25T08:09:52Z,2026-11-29T14:57:52Z,https://github.com/ccch1mneyyy/dsh-Go
-active,4,Ebony-Vinyl/dsh-our-free-model,90465,614,0,3,1,工作流,2026-09-24T16:17:19Z,2026-11-29T14:55:19Z,https://github.com/Ebony-Vinyl/dsh-our-free-model
-active,5,DDDMUC/dsh-free-search,1791,12,0,3,1,其他,2026-08-14T16:42:17Z,2026-11-29T14:52:40Z,https://github.com/DDDMUC/dsh-free-search
+active,1,Fei-Craft/DS-Bot,9298,8,0,1,0,工作流,2026-10-07T15:37:36Z,2026-11-29T21:27:05Z,https://github.com/Fei-Craft/DS-Bot
+active,2,ccch1mneyyy/dsh-TUI,8424,6,0,3,1,视觉,2026-08-13T12:49:31Z,2026-11-29T21:17:34Z,https://github.com/ccch1mneyyy/dsh-TUI
+active,3,nexu-io/opengame,3493,217,0,3,1,工作流,2026-11-25T10:35:45Z,2026-11-29T20:28:37Z,https://github.com/nexu-io/opengame
+active,4,aureth-labs/dsh-aurabot-qq,770,2,0,,0,终端,2026-10-24T06:43:38Z,2026-11-29T20:13:38Z,https://github.com/aureth-labs/dsh-aurabot-qq
+active,5,awesome-dsh-plugin/awesome-dsh-plugin,25870,8,0,3,1,终端,2026-08-13T13:55:31Z,2026-11-29T19:47:03Z,https://github.com/awesome-dsh-plugin/awesome-dsh-plugin
