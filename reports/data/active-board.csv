@@ -1,6 +1,6 @@
 list,rank,name,stars,delta,is_new,score,verified,category,created,pushed,url
-active,1,ningbainb/deepseek-harness-desktop,964,0,0,,0,视觉,2026-08-13T19:50:01Z,2026-11-28T21:22:58Z,https://github.com/ningbainb/deepseek-harness-desktop
-active,2,BotHarness/DeepSeekBot,1107,11,0,5,1,工作流,2026-09-16T22:02:12Z,2026-11-28T21:19:36Z,https://github.com/BotHarness/DeepSeekBot
-active,3,Fei-Craft/DS-Bot,9230,14,0,1,0,工作流,2026-10-07T15:37:36Z,2026-11-28T21:18:40Z,https://github.com/Fei-Craft/DS-Bot
-active,4,ai-timon/timon,806,3,0,,0,工作流,2026-11-06T17:30:24Z,2026-11-28T21:14:49Z,https://github.com/ai-timon/timon
-active,5,lijiaqi-AI-Product-Manager/dsh-agent-compare,536,,1,,0,视觉,2026-11-02T00:10:19Z,2026-11-28T21:08:20Z,https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare
+active,1,ccch1mneyyy/dsh-TUI,8391,5,0,3,1,视觉,2026-08-13T12:49:31Z,2026-11-29T02:38:05Z,https://github.com/ccch1mneyyy/dsh-TUI
+active,2,flizzywine/dsh-tavern,1802,2,0,3,1,工作流,2026-08-16T13:07:23Z,2026-11-29T02:37:34Z,https://github.com/flizzywine/dsh-tavern
+active,3,Miaotofu01/Study-Mate,1565,0,0,3,1,工作流,2026-09-17T19:36:05Z,2026-11-29T02:32:24Z,https://github.com/Miaotofu01/Study-Mate
+active,4,kingcharleslzy-ai/dsh-purge,13503,32,0,3,1,工作流,2026-10-16T07:44:27Z,2026-11-29T02:31:16Z,https://github.com/kingcharleslzy-ai/dsh-purge
+active,5,Ebony-Vinyl/dsh-our-free-model,89851,75,0,3,1,工作流,2026-09-24T16:17:19Z,2026-11-29T02:03:37Z,https://github.com/Ebony-Vinyl/dsh-our-free-model
