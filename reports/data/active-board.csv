@@ -1,6 +1,6 @@
 list,rank,name,stars,delta,is_new,score,verified,category,created,pushed,url
-active,1,Fei-Craft/DS-Bot,9298,8,0,1,0,工作流,2026-10-07T15:37:36Z,2026-11-29T21:27:05Z,https://github.com/Fei-Craft/DS-Bot
-active,2,ccch1mneyyy/dsh-TUI,8424,6,0,3,1,视觉,2026-08-13T12:49:31Z,2026-11-29T21:17:34Z,https://github.com/ccch1mneyyy/dsh-TUI
-active,3,nexu-io/opengame,3493,217,0,3,1,工作流,2026-11-25T10:35:45Z,2026-11-29T20:28:37Z,https://github.com/nexu-io/opengame
-active,4,aureth-labs/dsh-aurabot-qq,770,2,0,,0,终端,2026-10-24T06:43:38Z,2026-11-29T20:13:38Z,https://github.com/aureth-labs/dsh-aurabot-qq
-active,5,awesome-dsh-plugin/awesome-dsh-plugin,25870,8,0,3,1,终端,2026-08-13T13:55:31Z,2026-11-29T19:47:03Z,https://github.com/awesome-dsh-plugin/awesome-dsh-plugin
+active,1,Nwflower/dsh-claude-style,747,3,0,,0,视觉,2026-09-19T18:51:52Z,2026-11-30T03:02:17Z,https://github.com/Nwflower/dsh-claude-style
+active,2,flizzywine/dsh-tavern,1816,3,0,3,1,工作流,2026-08-16T13:07:23Z,2026-11-30T03:01:27Z,https://github.com/flizzywine/dsh-tavern
+active,3,Fei-Craft/DS-Bot,9324,26,0,1,0,工作流,2026-10-07T15:37:36Z,2026-11-30T02:52:08Z,https://github.com/Fei-Craft/DS-Bot
+active,4,ccch1mneyyy/dsh-TUI,8433,9,0,3,1,视觉,2026-08-13T12:49:31Z,2026-11-30T02:38:33Z,https://github.com/ccch1mneyyy/dsh-TUI
+active,5,ccch1mneyyy/dsh-Go,34658,103,0,1,0,视觉,2026-10-25T08:09:52Z,2026-11-30T02:31:08Z,https://github.com/ccch1mneyyy/dsh-Go
