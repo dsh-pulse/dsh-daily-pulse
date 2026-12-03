@@ -6,13 +6,13 @@
     }
   ],
   "@type": "Dataset",
-  "@id": "https://dsh-pulse.github.io/dsh-daily-pulse/structured/0343.json",
-  "name": "DSH Plugin Ecosystem Snapshot · Issue #343",
-  "description": "Daily snapshot of the DeepSeek Harness (DSH) plugin ecosystem: 37182 plugins total, +84 in 8h, official repo 290101 stars, npm weekly 700.7K.",
+  "@id": "https://dsh-pulse.github.io/dsh-daily-pulse/structured/0344.json",
+  "name": "DSH Plugin Ecosystem Snapshot · Issue #344",
+  "description": "Daily snapshot of the DeepSeek Harness (DSH) plugin ecosystem: 37286 plugins total, +58 in 8h, official repo 290313 stars, npm weekly 700.7K.",
   "url": "https://dsh-pulse.github.io/dsh-daily-pulse/latest.html",
-  "datePublished": "2026-12-02T17:09:42Z",
-  "dateModified": "2026-12-02T17:09:42Z",
-  "temporalCoverage": "2026-12-02T09:04:42Z/2026-12-02T17:09:42Z",
+  "datePublished": "2026-12-03T06:08:48Z",
+  "dateModified": "2026-12-03T06:08:48Z",
+  "temporalCoverage": "2026-12-02T22:03:48Z/2026-12-03T06:08:48Z",
   "inLanguage": "en",
   "publisher": {
     "@type": "Organization",
@@ -25,34 +25,34 @@
   },
   "distribution": {
     "@type": "DataDownload",
-    "contentUrl": "https://dsh-pulse.github.io/dsh-daily-pulse/structured/0343.json",
+    "contentUrl": "https://dsh-pulse.github.io/dsh-daily-pulse/structured/0344.json",
     "encodingFormat": "application/json"
   },
   "variableMeasured": [
     {
       "@type": "PropertyValue",
       "name": "Total plugins (topic count, incl. forks)",
-      "value": 37182
+      "value": 37286
     },
     {
       "@type": "PropertyValue",
       "name": "Tracked plugins (non-fork)",
-      "value": 36632
+      "value": 36737
     },
     {
       "@type": "PropertyValue",
       "name": "New repos in 8h",
-      "value": 84
+      "value": 58
     },
     {
       "@type": "PropertyValue",
       "name": "Official repo stars",
-      "value": 290101
+      "value": 290313
     },
     {
       "@type": "PropertyValue",
       "name": "Official repo forks",
-      "value": 36351
+      "value": 36381
     },
     {
       "@type": "PropertyValue",
@@ -62,35 +62,35 @@
     {
       "@type": "PropertyValue",
       "name": "Official stars delta (8h)",
-      "value": 90
+      "value": 212
     },
     {
       "@type": "PropertyValue",
       "name": "Ecosystem health score",
-      "value": 39
+      "value": 38
     },
     {
       "@type": "PropertyValue",
       "name": "Stale repos (7d no push)",
-      "value": 30714
+      "value": 30844
     },
     {
       "@type": "PropertyValue",
       "name": "Stale repos (24h no push)",
-      "value": 35030
+      "value": 35133
     }
   ],
   "kpis": {
-    "total_plugins": 37182,
-    "non_fork_plugins": 36632,
+    "total_plugins": 37286,
+    "non_fork_plugins": 36737,
     "count_source": "topics-page",
-    "new_8h_repos": 84,
-    "official_stars": 290101,
-    "official_forks": 36351,
+    "new_8h_repos": 58,
+    "official_stars": 290313,
+    "official_forks": 36381,
     "npm_weekly_downloads": 700698,
     "npm_daily": 102825,
     "npm_daily_date": "2026-12-01",
-    "delta_8h_stars": 90
+    "delta_8h_stars": 212
   },
   "official": {
     "full_name": "deepseek-ai/deepseek-harness",
@@ -102,52 +102,52 @@
     {
       "rank": 1,
       "name": "Ebony-Vinyl/dsh-our-free-model",
-      "stars": 92849,
-      "delta": 194,
+      "stars": 93148,
+      "delta": 299,
       "category": "工作流",
       "score": 3,
       "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
       "created": "2026-09-24T16:17:19Z",
-      "pushed": "2026-11-30T08:02:53Z"
+      "pushed": "2026-12-03T05:06:59Z"
     },
     {
       "rank": 2,
       "name": "anywhere-labs/dsh-desktop",
-      "stars": 37205,
-      "delta": 11,
+      "stars": 37226,
+      "delta": 21,
       "category": "视觉",
       "score": 3,
       "url": "https://github.com/anywhere-labs/dsh-desktop",
       "created": "2026-08-13T16:30:50Z",
-      "pushed": "2026-12-02T10:39:42Z"
+      "pushed": "2026-12-02T20:15:42Z"
     },
     {
       "rank": 3,
       "name": "awesome-dsh-plugin/awesome-dsh-plugin",
-      "stars": 26085,
-      "delta": 16,
+      "stars": 26106,
+      "delta": 21,
       "category": "终端",
       "score": 3,
       "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin",
       "created": "2026-08-13T13:55:31Z",
-      "pushed": "2026-12-02T16:40:02Z"
+      "pushed": "2026-12-02T22:56:10Z"
     },
     {
       "rank": 4,
       "name": "dataelement/dsh-desktop",
-      "stars": 19173,
-      "delta": 11,
+      "stars": 19210,
+      "delta": 37,
       "category": "视觉",
       "score": 5,
       "url": "https://github.com/dataelement/dsh-desktop",
       "created": "2026-08-13T13:45:50Z",
-      "pushed": "2026-12-02T17:09:25Z"
+      "pushed": "2026-12-03T05:50:49Z"
     },
     {
       "rank": 5,
       "name": "kingcharleslzy-ai/dsh-purge",
-      "stars": 14601,
-      "delta": 68,
+      "stars": 14716,
+      "delta": 115,
       "category": "工作流",
       "score": 3,
       "url": "https://github.com/kingcharleslzy-ai/dsh-purge",
@@ -157,51 +157,51 @@
     {
       "rank": 6,
       "name": "dsh-market/dsh-market",
-      "stars": 14020,
-      "delta": 18,
+      "stars": 14053,
+      "delta": 33,
       "category": "视觉",
       "score": 3,
       "url": "https://github.com/dsh-market/dsh-market",
       "created": "2026-08-14T04:58:15Z",
-      "pushed": "2026-12-02T16:30:42Z"
+      "pushed": "2026-12-03T02:48:04Z"
     }
   ],
   "growth": [
     {
       "rank": 1,
       "name": "Ebony-Vinyl/dsh-our-free-model",
-      "delta": 194,
-      "stars": 92849
+      "delta": 299,
+      "stars": 93148
     },
     {
       "rank": 2,
       "name": "kingcharleslzy-ai/dsh-purge",
-      "delta": 68,
-      "stars": 14601
+      "delta": 115,
+      "stars": 14716
     },
     {
       "rank": 3,
-      "name": "dsh-market/dsh-market",
-      "delta": 18,
-      "stars": 14020
+      "name": "dataelement/dsh-desktop",
+      "delta": 37,
+      "stars": 19210
     },
     {
       "rank": 4,
-      "name": "awesome-dsh-plugin/awesome-dsh-plugin",
-      "delta": 16,
-      "stars": 26085
+      "name": "dsh-market/dsh-market",
+      "delta": 33,
+      "stars": 14053
     },
     {
       "rank": 5,
       "name": "anywhere-labs/dsh-desktop",
-      "delta": 11,
-      "stars": 37205
+      "delta": 21,
+      "stars": 37226
     },
     {
       "rank": 6,
-      "name": "dataelement/dsh-desktop",
-      "delta": 11,
-      "stars": 19173
+      "name": "awesome-dsh-plugin/awesome-dsh-plugin",
+      "delta": 21,
+      "stars": 26106
     }
   ],
   "official_activity": [
@@ -222,7 +222,7 @@
     }
   ],
   "health": {
-    "score": 39,
+    "score": 38,
     "factors": {
       "activity": {
         "score": 6,
@@ -249,12 +249,12 @@
         "note": "爆发榜 top1 占比（越低越好）"
       }
     },
-    "stale_7d": 30714,
-    "stale_1d": 35030,
-    "total_tracked": 36632
+    "stale_7d": 30844,
+    "stale_1d": 35133,
+    "total_tracked": 36737
   },
   "summary": {
-    "en": "DSH ecosystem added 84 plugin repos in 8h; official repo now at 290,101 stars. Rookie leader: Ebony-Vinyl/dsh-our-free-model. 7-day abandonment 83.8%.",
-    "zh": "DSH 生态今日 8 小时新增 <b>84</b> 个插件仓库，官方 stars 达 <b>290,101</b>；新秀榜首 <b>Ebony-Vinyl/dsh-our-free-model</b> 领跑。7 天弃养率 83.8%，生态整体健康。"
+    "en": "DSH ecosystem added 58 plugin repos in 8h; official repo now at 290,313 stars. Rookie leader: Ebony-Vinyl/dsh-our-free-model. 7-day abandonment 84.0%.",
+    "zh": "DSH 生态今日 8 小时新增 <b>58</b> 个插件仓库，官方 stars 达 <b>290,313</b>；新秀榜首 <b>Ebony-Vinyl/dsh-our-free-model</b> 领跑。7 天弃养率 84.0%，生态整体健康。"
   }
 }
