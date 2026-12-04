@@ -1,6 +1,6 @@
 list,rank,name,stars,delta,is_new,score,verified,category,created,pushed,url
-active,1,ccch1mneyyy/dsh-TUI,8680,30,0,3,1,视觉,2026-08-13T12:49:31Z,2026-12-04T10:52:58Z,https://github.com/ccch1mneyyy/dsh-TUI
-active,2,ccch1mneyyy/dsh-Go,37948,391,0,1,0,视觉,2026-10-25T08:09:52Z,2026-12-04T10:52:56Z,https://github.com/ccch1mneyyy/dsh-Go
-active,3,Fei-Craft/DS-Bot,9795,45,0,1,0,工作流,2026-10-07T15:37:36Z,2026-12-04T10:52:05Z,https://github.com/Fei-Craft/DS-Bot
-active,4,saya-ch/dsh-mobile,1051,4,0,3,1,视觉,2026-08-15T05:28:38Z,2026-12-04T10:51:26Z,https://github.com/saya-ch/dsh-mobile
-active,5,Han-1413141/dsh-cost-meter,793,2,0,,0,视觉,2026-08-13T14:57:55Z,2026-12-04T10:38:44Z,https://github.com/Han-1413141/dsh-cost-meter
+active,1,ningbainb/deepseek-harness-desktop,977,0,0,,0,视觉,2026-08-13T19:50:01Z,2026-12-04T14:16:36Z,https://github.com/ningbainb/deepseek-harness-desktop
+active,2,ccch1mneyyy/dsh-Go,38042,94,0,1,0,视觉,2026-10-25T08:09:52Z,2026-12-04T14:15:39Z,https://github.com/ccch1mneyyy/dsh-Go
+active,3,WNLUO/dsh-mobile-plugin,654,7,0,,0,工作流,2026-10-11T07:59:47Z,2026-12-04T14:12:04Z,https://github.com/WNLUO/dsh-mobile-plugin
+active,4,ccch1mneyyy/dsh-TUI,8685,5,0,3,1,视觉,2026-08-13T12:49:31Z,2026-12-04T14:06:40Z,https://github.com/ccch1mneyyy/dsh-TUI
+active,5,dsh-tauri/deepseek-harness-desktop,3814,1,0,3,1,视觉,2026-08-14T02:36:29Z,2026-12-04T14:03:52Z,https://github.com/dsh-tauri/deepseek-harness-desktop
