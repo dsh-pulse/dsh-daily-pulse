@@ -1,6 +1,6 @@
 list,rank,name,stars,delta,is_new,score,verified,category,created,pushed,url
-active,1,Fei-Craft/DS-Bot,9812,13,0,1,0,工作流,2026-10-07T15:37:36Z,2026-12-04T21:45:19Z,https://github.com/Fei-Craft/DS-Bot
-active,2,JimLiu/open-artifact,1001,9,0,,0,视觉,2026-11-17T02:25:25Z,2026-12-04T21:36:29Z,https://github.com/JimLiu/open-artifact
-active,3,ccch1mneyyy/dsh-Go,38171,129,0,1,0,视觉,2026-10-25T08:09:52Z,2026-12-04T21:11:13Z,https://github.com/ccch1mneyyy/dsh-Go
-active,4,ai-timon/timon,896,6,0,,0,工作流,2026-11-06T17:30:24Z,2026-12-04T20:38:20Z,https://github.com/ai-timon/timon
-active,5,ningbainb/deepseek-harness-desktop,979,2,0,,0,视觉,2026-08-13T19:50:01Z,2026-12-04T20:23:07Z,https://github.com/ningbainb/deepseek-harness-desktop
+active,1,dsh-tauri/deepseek-harness-desktop,3800,-16,0,3,1,视觉,2026-08-14T02:36:29Z,2026-12-05T03:03:40Z,https://github.com/dsh-tauri/deepseek-harness-desktop
+active,2,ningbainb/deepseek-harness-desktop,979,0,0,,0,视觉,2026-08-13T19:50:01Z,2026-12-05T03:03:08Z,https://github.com/ningbainb/deepseek-harness-desktop
+active,3,ccch1mneyyy/dsh-TUI,8693,3,0,3,1,视觉,2026-08-13T12:49:31Z,2026-12-05T03:00:55Z,https://github.com/ccch1mneyyy/dsh-TUI
+active,4,Miaotofu01/Study-Mate,1616,1,0,3,1,工作流,2026-09-17T19:36:05Z,2026-12-05T02:57:07Z,https://github.com/Miaotofu01/Study-Mate
+active,5,Fei-Craft/DS-Bot,9820,8,0,1,0,工作流,2026-10-07T15:37:36Z,2026-12-05T02:45:40Z,https://github.com/Fei-Craft/DS-Bot
