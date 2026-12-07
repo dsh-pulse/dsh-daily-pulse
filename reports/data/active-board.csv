@@ -1,6 +1,6 @@
 list,rank,name,stars,delta,is_new,score,verified,category,created,pushed,url
-active,1,ccch1mneyyy/dsh-Go,39582,128,0,1,0,视觉,2026-10-25T08:09:52Z,2026-12-06T21:34:18Z,https://github.com/ccch1mneyyy/dsh-Go
-active,2,openartifactsai/open-artifacts,1054,7,0,,0,视觉,2026-11-17T02:25:25Z,2026-12-06T21:21:58Z,https://github.com/openartifactsai/open-artifacts
-active,3,ccch1mneyyy/dsh-TUI,8757,5,0,3,1,视觉,2026-08-13T12:49:31Z,2026-12-06T21:18:25Z,https://github.com/ccch1mneyyy/dsh-TUI
-active,4,anywhere-labs/dsh-desktop,37362,2,0,3,1,视觉,2026-08-13T16:30:50Z,2026-12-06T21:12:27Z,https://github.com/anywhere-labs/dsh-desktop
-active,5,Fei-Craft/DS-Bot,9915,10,0,1,0,工作流,2026-10-07T15:37:36Z,2026-12-06T20:16:58Z,https://github.com/Fei-Craft/DS-Bot
+active,1,ccch1mneyyy/dsh-Go,39685,103,0,1,0,视觉,2026-10-25T08:09:52Z,2026-12-07T02:56:55Z,https://github.com/ccch1mneyyy/dsh-Go
+active,2,openartifactsai/open-artifacts,1062,8,0,,0,视觉,2026-11-17T02:25:25Z,2026-12-07T02:55:24Z,https://github.com/openartifactsai/open-artifacts
+active,3,Fei-Craft/DS-Bot,9931,16,0,1,0,工作流,2026-10-07T15:37:36Z,2026-12-07T02:52:03Z,https://github.com/Fei-Craft/DS-Bot
+active,4,flizzywine/dsh-tavern,1883,2,0,3,1,视觉,2026-08-16T13:07:23Z,2026-12-07T02:32:37Z,https://github.com/flizzywine/dsh-tavern
+active,5,PC2005-cloud/dsh-pet,7076,2,0,1,0,视觉,2026-08-14T00:38:45Z,2026-12-07T02:29:14Z,https://github.com/PC2005-cloud/dsh-pet
