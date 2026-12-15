@@ -1,6 +1,6 @@
 list,rank,name,stars,delta,is_new,score,verified,category,created,pushed,url
-active,1,ysr666/dsh-vision-router,1321,2,0,3,1,视觉,2026-08-13T18:57:47Z,2026-12-15T11:06:12Z,https://github.com/ysr666/dsh-vision-router
-active,2,Fei-Craft/DS-Bot,10492,27,0,1,0,工作流,2026-10-07T15:37:36Z,2026-12-15T11:04:51Z,https://github.com/Fei-Craft/DS-Bot
-active,3,kingcharleslzy-ai/dsh-purge,18451,394,0,3,1,工作流,2026-10-16T07:44:27Z,2026-12-15T11:03:28Z,https://github.com/kingcharleslzy-ai/dsh-purge
-active,4,saya-ch/dsh-mobile,1107,7,0,,0,视觉,2026-08-15T05:28:38Z,2026-12-15T11:03:19Z,https://github.com/saya-ch/dsh-mobile
-active,5,flizzywine/dsh-tavern,2003,4,0,3,1,视觉,2026-08-16T13:07:23Z,2026-12-15T11:03:06Z,https://github.com/flizzywine/dsh-tavern
+active,1,flizzywine/dsh-tavern,2006,3,0,3,1,视觉,2026-08-16T13:07:23Z,2026-12-15T15:52:35Z,https://github.com/flizzywine/dsh-tavern
+active,2,dsh-tauri/deepseek-harness-desktop,3714,2,0,3,1,视觉,2026-08-14T02:36:29Z,2026-12-15T15:52:22Z,https://github.com/dsh-tauri/deepseek-harness-desktop
+active,3,ai-timon/timon,987,0,0,,0,工作流,2026-11-06T17:30:24Z,2026-12-15T15:46:10Z,https://github.com/ai-timon/timon
+active,4,Ebony-Vinyl/dsh-our-free-model,98650,93,0,3,1,工作流,2026-09-24T16:17:19Z,2026-12-15T15:40:32Z,https://github.com/Ebony-Vinyl/dsh-our-free-model
+active,5,ccch1mneyyy/dsh-TUI,9056,5,0,3,1,视觉,2026-08-13T12:49:31Z,2026-12-15T15:37:08Z,https://github.com/ccch1mneyyy/dsh-TUI
