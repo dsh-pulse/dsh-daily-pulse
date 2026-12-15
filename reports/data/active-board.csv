@@ -1,6 +1,6 @@
 list,rank,name,stars,delta,is_new,score,verified,category,created,pushed,url
-active,1,kelai141/dsh-mobile-apk,1214,4,0,1,0,视觉,2026-08-13T23:55:34Z,2026-12-15T00:22:27Z,https://github.com/kelai141/dsh-mobile-apk
-active,2,ccch1mneyyy/dsh-Go,54134,1389,0,1,0,视觉,2026-10-25T08:09:52Z,2026-12-14T23:51:28Z,https://github.com/ccch1mneyyy/dsh-Go
-active,3,ccch1mneyyy/dsh-TUI,9019,19,0,3,1,视觉,2026-08-13T12:49:31Z,2026-12-14T23:50:42Z,https://github.com/ccch1mneyyy/dsh-TUI
-active,4,Fei-Craft/DS-Bot,10465,31,0,1,0,工作流,2026-10-07T15:37:36Z,2026-12-14T23:05:03Z,https://github.com/Fei-Craft/DS-Bot
-active,5,awesome-dsh-plugin/awesome-dsh-plugin,26666,23,0,3,1,终端,2026-08-13T13:55:31Z,2026-12-14T22:53:25Z,https://github.com/awesome-dsh-plugin/awesome-dsh-plugin
+active,1,ysr666/dsh-vision-router,1321,2,0,3,1,视觉,2026-08-13T18:57:47Z,2026-12-15T11:06:12Z,https://github.com/ysr666/dsh-vision-router
+active,2,Fei-Craft/DS-Bot,10492,27,0,1,0,工作流,2026-10-07T15:37:36Z,2026-12-15T11:04:51Z,https://github.com/Fei-Craft/DS-Bot
+active,3,kingcharleslzy-ai/dsh-purge,18451,394,0,3,1,工作流,2026-10-16T07:44:27Z,2026-12-15T11:03:28Z,https://github.com/kingcharleslzy-ai/dsh-purge
+active,4,saya-ch/dsh-mobile,1107,7,0,,0,视觉,2026-08-15T05:28:38Z,2026-12-15T11:03:19Z,https://github.com/saya-ch/dsh-mobile
+active,5,flizzywine/dsh-tavern,2003,4,0,3,1,视觉,2026-08-16T13:07:23Z,2026-12-15T11:03:06Z,https://github.com/flizzywine/dsh-tavern
