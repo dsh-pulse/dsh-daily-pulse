@@ -1,6 +1,6 @@
 list,rank,name,stars,delta,is_new,score,verified,category,created,pushed,url
-active,1,sixtysevenlf/dsh-blender-plugin,2547,0,0,3,1,视觉,2026-09-13T16:07:04Z,2026-12-18T00:57:14Z,https://github.com/sixtysevenlf/dsh-blender-plugin
-active,2,chenkezhen480/dsh-world,657,-1,0,,0,工作流,2026-10-24T05:53:18Z,2026-12-18T00:55:22Z,https://github.com/chenkezhen480/dsh-world
-active,3,ccch1mneyyy/dsh-TUI,9158,4,0,3,1,视觉,2026-08-13T12:49:31Z,2026-12-18T00:53:43Z,https://github.com/ccch1mneyyy/dsh-TUI
-active,4,liguobao/ds-harness-remote,4808,6,0,3,1,终端,2026-08-14T15:33:53Z,2026-12-18T00:44:23Z,https://github.com/liguobao/ds-harness-remote
-active,5,elysia395/dsh-wallpaper-engine,10068,7,0,3,1,视觉,2026-08-16T16:04:08Z,2026-12-18T00:30:54Z,https://github.com/elysia395/dsh-wallpaper-engine
+active,1,Fei-Craft/DS-Bot,10722,31,0,1,0,工作流,2026-10-07T15:37:36Z,2026-12-18T11:55:43Z,https://github.com/Fei-Craft/DS-Bot
+active,2,kingcharleslzy-ai/dsh-purge,19966,173,0,3,1,工作流,2026-10-16T07:44:27Z,2026-12-18T11:53:21Z,https://github.com/kingcharleslzy-ai/dsh-purge
+active,3,nexu-io/opentv,1314,275,0,3,1,工作流,2026-12-14T16:35:31Z,2026-12-18T11:53:08Z,https://github.com/nexu-io/opentv
+active,4,T-Auto/dsh-ops,6423,18,0,5,1,视觉,2026-10-08T07:09:25Z,2026-12-18T11:51:48Z,https://github.com/T-Auto/dsh-ops
+active,5,himovo/movo,868,4,0,,0,工作流,2026-09-01T08:46:57Z,2026-12-18T11:47:34Z,https://github.com/himovo/movo
