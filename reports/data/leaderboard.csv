@@ -1,13 +1,13 @@
 list,rank,name,desc,stars,delta,is_new,score,category,created,pushed,url
-leaderboard,1,Ebony-Vinyl/dsh-our-free-model,Our Free Model (OFM) 本地 AI 模型网关：接入 DeepSeek、Kimi、GLM、Qwen 等免费与自有账号渠道，提供 DSH 插件、独,99816,128,0,3,视觉,2026-09-24T16:17:19Z,2026-12-19T11:25:31Z,https://github.com/Ebony-Vinyl/dsh-our-free-model
-leaderboard,2,anywhere-labs/dsh-desktop,为 DeepSeek Harness (DSH) 插件生态打造的现代化桌面端解决方案。万物皆「插件」，桌面本身也是「插件」。,37960,17,0,3,视觉,2026-08-13T16:30:50Z,2026-12-19T11:24:12Z,https://github.com/anywhere-labs/dsh-desktop
-leaderboard,3,awesome-dsh-plugin/awesome-dsh-plugin,A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件精选列表,26882,27,0,3,终端,2026-08-13T13:55:31Z,2026-12-18T23:11:43Z,https://github.com/awesome-dsh-plugin/awesome-dsh-plugin
-leaderboard,4,dataelement/dsh-desktop,DSHDesktop：DeepSeek Harness Desktop / DeepSeek Harness 桌面版,20745,-47,0,5,视觉,2026-08-13T13:45:50Z,2026-12-18T14:54:19Z,https://github.com/dataelement/dsh-desktop
-leaderboard,5,kingcharleslzy-ai/dsh-purge,dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / Yu,20222,134,0,3,工作流,2026-10-16T07:44:27Z,2026-12-19T02:28:33Z,https://github.com/kingcharleslzy-ai/dsh-purge
-leaderboard,6,dsh-market/dsh-market,"The plugin market inside DeepSeek Harness — browse, search, one-click install · ",15080,40,0,3,视觉,2026-08-14T04:58:15Z,2026-12-19T03:08:32Z,https://github.com/dsh-market/dsh-market
-growth,1,kingcharleslzy-ai/dsh-purge,dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / Yu,20222,134,0,3,工作流,,,https://github.com/kingcharleslzy-ai/dsh-purge
-growth,2,Ebony-Vinyl/dsh-our-free-model,Our Free Model (OFM) 本地 AI 模型网关：接入 DeepSeek、Kimi、GLM、Qwen 等免费与自有账号渠道，提供 DSH 插件、独,99816,128,0,3,视觉,,,https://github.com/Ebony-Vinyl/dsh-our-free-model
-growth,3,dsh-market/dsh-market,"The plugin market inside DeepSeek Harness — browse, search, one-click install · ",15080,40,0,3,视觉,,,https://github.com/dsh-market/dsh-market
-growth,4,awesome-dsh-plugin/awesome-dsh-plugin,A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件精选列表,26882,27,0,3,终端,,,https://github.com/awesome-dsh-plugin/awesome-dsh-plugin
-growth,5,anywhere-labs/dsh-desktop,为 DeepSeek Harness (DSH) 插件生态打造的现代化桌面端解决方案。万物皆「插件」，桌面本身也是「插件」。,37960,17,0,3,视觉,,,https://github.com/anywhere-labs/dsh-desktop
-growth,6,dataelement/dsh-desktop,DSHDesktop：DeepSeek Harness Desktop / DeepSeek Harness 桌面版,20745,-47,0,5,视觉,,,https://github.com/dataelement/dsh-desktop
+leaderboard,1,Ebony-Vinyl/dsh-our-free-model,无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent ,99930,114,0,3,视觉,2026-09-24T16:17:19Z,2026-12-19T16:56:10Z,https://github.com/Ebony-Vinyl/dsh-our-free-model
+leaderboard,2,anywhere-labs/dsh-desktop,为 DeepSeek Harness (DSH) 插件生态打造的现代化桌面端解决方案。万物皆「插件」，桌面本身也是「插件」。,37976,16,0,3,视觉,2026-08-13T16:30:50Z,2026-12-19T11:24:12Z,https://github.com/anywhere-labs/dsh-desktop
+leaderboard,3,awesome-dsh-plugin/awesome-dsh-plugin,A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件精选列表,26900,18,0,3,终端,2026-08-13T13:55:31Z,2026-12-19T16:36:30Z,https://github.com/awesome-dsh-plugin/awesome-dsh-plugin
+leaderboard,4,dataelement/dsh-desktop,DSHDesktop：DeepSeek Harness Desktop / DeepSeek Harness 桌面版,20748,3,0,5,视觉,2026-08-13T13:45:50Z,2026-12-18T14:54:19Z,https://github.com/dataelement/dsh-desktop
+leaderboard,5,kingcharleslzy-ai/dsh-purge,dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / Yu,20312,90,0,3,工作流,2026-10-16T07:44:27Z,2026-12-19T02:28:33Z,https://github.com/kingcharleslzy-ai/dsh-purge
+leaderboard,6,dsh-market/dsh-market,"The plugin market inside DeepSeek Harness — browse, search, one-click install · ",15100,20,0,3,视觉,2026-08-14T04:58:15Z,2026-12-19T16:11:35Z,https://github.com/dsh-market/dsh-market
+growth,1,Ebony-Vinyl/dsh-our-free-model,无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent ,99930,114,0,3,视觉,,,https://github.com/Ebony-Vinyl/dsh-our-free-model
+growth,2,kingcharleslzy-ai/dsh-purge,dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / Yu,20312,90,0,3,工作流,,,https://github.com/kingcharleslzy-ai/dsh-purge
+growth,3,dsh-market/dsh-market,"The plugin market inside DeepSeek Harness — browse, search, one-click install · ",15100,20,0,3,视觉,,,https://github.com/dsh-market/dsh-market
+growth,4,awesome-dsh-plugin/awesome-dsh-plugin,A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件精选列表,26900,18,0,3,终端,,,https://github.com/awesome-dsh-plugin/awesome-dsh-plugin
+growth,5,anywhere-labs/dsh-desktop,为 DeepSeek Harness (DSH) 插件生态打造的现代化桌面端解决方案。万物皆「插件」，桌面本身也是「插件」。,37976,16,0,3,视觉,,,https://github.com/anywhere-labs/dsh-desktop
+growth,6,dataelement/dsh-desktop,DSHDesktop：DeepSeek Harness Desktop / DeepSeek Harness 桌面版,20748,3,0,5,视觉,,,https://github.com/dataelement/dsh-desktop
