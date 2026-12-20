@@ -1,6 +1,6 @@
 list,rank,name,stars,delta,is_new,score,verified,category,created,pushed,url
-active,1,bowenliang123/dsh-context,5662,6,0,3,1,工作流,2026-08-14T08:23:28Z,2026-12-19T17:59:24Z,https://github.com/bowenliang123/dsh-context
-active,2,kelai141/dsh-mobile-apk,1219,1,0,1,0,视觉,2026-08-13T23:55:34Z,2026-12-19T17:59:13Z,https://github.com/kelai141/dsh-mobile-apk
-active,3,openartifactsai/open-artifacts,1728,10,0,3,1,视觉,2026-11-17T02:25:25Z,2026-12-19T17:57:35Z,https://github.com/openartifactsai/open-artifacts
-active,4,ccch1mneyyy/dsh-TUI,9222,16,0,3,1,视觉,2026-08-13T12:49:31Z,2026-12-19T17:56:02Z,https://github.com/ccch1mneyyy/dsh-TUI
-active,5,WNLUO/dsh-mobile-plugin,1031,3,0,,0,工作流,2026-10-11T07:59:47Z,2026-12-19T17:55:57Z,https://github.com/WNLUO/dsh-mobile-plugin
+active,1,ccch1mneyyy/dsh-TUI,9229,7,0,3,1,视觉,2026-08-13T12:49:31Z,2026-12-20T00:16:36Z,https://github.com/ccch1mneyyy/dsh-TUI
+active,2,Fei-Craft/DS-Bot,10779,2,0,1,0,工作流,2026-10-07T15:37:36Z,2026-12-20T00:09:55Z,https://github.com/Fei-Craft/DS-Bot
+active,3,openartifactsai/open-artifacts,1732,4,0,3,1,视觉,2026-11-17T02:25:25Z,2026-12-20T00:03:12Z,https://github.com/openartifactsai/open-artifacts
+active,4,dingminhua/dsh-connect-workbuddy,2750,2,0,3,1,终端,2026-08-28T13:37:00Z,2026-12-19T23:54:40Z,https://github.com/dingminhua/dsh-connect-workbuddy
+active,5,acryldev/acryl,714,0,0,,0,视觉,2026-08-25T15:53:56Z,2026-12-19T23:31:47Z,https://github.com/acryldev/acryl
