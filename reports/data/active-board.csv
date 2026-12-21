@@ -1,6 +1,6 @@
 list,rank,name,stars,delta,is_new,score,verified,category,created,pushed,url
-active,1,Fei-Craft/DS-Bot,10850,30,0,1,0,工作流,2026-10-07T15:37:36Z,2026-12-21T14:05:57Z,https://github.com/Fei-Craft/DS-Bot
-active,2,kingcharleslzy-ai/dsh-purge,20779,193,0,3,1,工作流,2026-10-16T07:44:27Z,2026-12-21T14:01:26Z,https://github.com/kingcharleslzy-ai/dsh-purge
-active,3,dsh-tauri/deepseek-harness-desktop,3720,7,0,3,1,视觉,2026-08-14T02:36:29Z,2026-12-21T13:57:14Z,https://github.com/dsh-tauri/deepseek-harness-desktop
-active,4,flizzywine/dsh-tavern,2058,6,0,3,1,视觉,2026-08-16T13:07:23Z,2026-12-21T13:56:15Z,https://github.com/flizzywine/dsh-tavern
-active,5,nexu-io/opentv,1937,151,0,3,1,工作流,2026-12-14T16:35:31Z,2026-12-21T13:56:06Z,https://github.com/nexu-io/opentv
+active,1,Fei-Craft/DS-Bot,10855,5,0,1,0,工作流,2026-10-07T15:37:36Z,2026-12-21T21:54:15Z,https://github.com/Fei-Craft/DS-Bot
+active,2,nexu-io/opentv,1991,54,0,3,1,工作流,2026-12-14T16:35:31Z,2026-12-21T21:51:15Z,https://github.com/nexu-io/opentv
+active,3,ccch1mneyyy/dsh-TUI,9278,11,0,3,1,视觉,2026-08-13T12:49:31Z,2026-12-21T21:35:19Z,https://github.com/ccch1mneyyy/dsh-TUI
+active,4,openartifactsai/open-artifacts,1917,32,0,3,1,视觉,2026-11-17T02:25:25Z,2026-12-21T21:02:54Z,https://github.com/openartifactsai/open-artifacts
+active,5,ccch1mneyyy/dsh-Go,68805,453,0,1,0,视觉,2026-10-25T08:09:52Z,2026-12-21T20:59:44Z,https://github.com/ccch1mneyyy/dsh-Go
