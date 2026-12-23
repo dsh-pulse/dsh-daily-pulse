@@ -1,6 +1,6 @@
 list,rank,name,stars,delta,is_new,score,verified,category,created,pushed,url
-active,1,BotHarness/DeepSeekBot,1127,1,0,,0,工作流,2026-09-16T22:02:12Z,2026-12-23T01:52:45Z,https://github.com/BotHarness/DeepSeekBot
-active,2,ThinkFlowLab/OpenDirector,1076,10,0,,0,工作流,2026-10-26T12:41:27Z,2026-12-23T01:47:22Z,https://github.com/ThinkFlowLab/OpenDirector
-active,3,himovo/movo,886,2,0,,0,工作流,2026-09-01T08:46:57Z,2026-12-23T01:45:13Z,https://github.com/himovo/movo
-active,4,nexu-io/opentv,2220,25,0,3,1,工作流,2026-12-14T16:35:31Z,2026-12-23T01:40:11Z,https://github.com/nexu-io/opentv
-active,5,ccch1mneyyy/dsh-TUI,9314,4,0,3,1,视觉,2026-08-13T12:49:31Z,2026-12-23T01:25:30Z,https://github.com/ccch1mneyyy/dsh-TUI
+active,1,nexu-io/opentv,2303,83,0,3,1,工作流,2026-12-14T16:35:31Z,2026-12-23T12:55:29Z,https://github.com/nexu-io/opentv
+active,2,ThinkFlowLab/OpenDirector,1112,36,0,,0,工作流,2026-10-26T12:41:27Z,2026-12-23T12:53:54Z,https://github.com/ThinkFlowLab/OpenDirector
+active,3,awesome-dsh-plugin/awesome-dsh-plugin,27031,22,0,3,1,终端,2026-08-13T13:55:31Z,2026-12-23T12:50:19Z,https://github.com/awesome-dsh-plugin/awesome-dsh-plugin
+active,4,shanliuling/dsh-image-gen,2204,11,0,3,1,工作流,2026-08-17T10:16:37Z,2026-12-23T12:49:17Z,https://github.com/shanliuling/dsh-image-gen
+active,5,dream-num/officelab,2207,2,0,3,1,工作流,2026-08-14T09:24:34Z,2026-12-23T12:49:16Z,https://github.com/dream-num/officelab
