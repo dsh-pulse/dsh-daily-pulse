@@ -1,6 +1,6 @@
 list,rank,name,stars,delta,is_new,score,verified,category,created,pushed,url
-active,1,openartifactsai/open-artifacts,2025,28,0,3,1,视觉,2026-11-17T02:25:25Z,2026-12-22T20:06:57Z,https://github.com/openartifactsai/open-artifacts
-active,2,bowenliang123/dsh-context,5717,6,0,3,1,工作流,2026-08-14T08:23:28Z,2026-12-22T20:06:17Z,https://github.com/bowenliang123/dsh-context
-active,3,nexu-io/opentv,2195,55,0,3,1,工作流,2026-12-14T16:35:31Z,2026-12-22T20:04:54Z,https://github.com/nexu-io/opentv
-active,4,BotHarness/DeepSeekBot,1126,0,0,,0,工作流,2026-09-16T22:02:12Z,2026-12-22T20:04:46Z,https://github.com/BotHarness/DeepSeekBot
-active,5,Fei-Craft/DS-Bot,10908,13,0,1,0,工作流,2026-10-07T15:37:36Z,2026-12-22T19:59:18Z,https://github.com/Fei-Craft/DS-Bot
+active,1,BotHarness/DeepSeekBot,1127,1,0,,0,工作流,2026-09-16T22:02:12Z,2026-12-23T01:52:45Z,https://github.com/BotHarness/DeepSeekBot
+active,2,ThinkFlowLab/OpenDirector,1076,10,0,,0,工作流,2026-10-26T12:41:27Z,2026-12-23T01:47:22Z,https://github.com/ThinkFlowLab/OpenDirector
+active,3,himovo/movo,886,2,0,,0,工作流,2026-09-01T08:46:57Z,2026-12-23T01:45:13Z,https://github.com/himovo/movo
+active,4,nexu-io/opentv,2220,25,0,3,1,工作流,2026-12-14T16:35:31Z,2026-12-23T01:40:11Z,https://github.com/nexu-io/opentv
+active,5,ccch1mneyyy/dsh-TUI,9314,4,0,3,1,视觉,2026-08-13T12:49:31Z,2026-12-23T01:25:30Z,https://github.com/ccch1mneyyy/dsh-TUI
