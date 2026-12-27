@@ -1,6 +1,6 @@
 list,rank,name,stars,delta,is_new,score,verified,category,created,pushed,url
-active,1,Fei-Craft/DS-Bot,11055,6,0,1,0,工作流,2026-10-07T15:37:36Z,2026-12-26T18:35:22Z,https://github.com/Fei-Craft/DS-Bot
-active,2,liguobao/ds-harness-remote,5232,8,0,3,1,终端,2026-08-14T15:33:53Z,2026-12-26T18:33:20Z,https://github.com/liguobao/ds-harness-remote
-active,3,ThinkFlowLab/OpenDirector,1269,8,0,,0,工作流,2026-10-26T12:41:27Z,2026-12-26T18:32:12Z,https://github.com/ThinkFlowLab/OpenDirector
-active,4,ccch1mneyyy/dsh-Go,79743,680,0,1,0,视觉,2026-10-25T08:09:52Z,2026-12-26T18:31:00Z,https://github.com/ccch1mneyyy/dsh-Go
-active,5,Yu-tao-Li/dsh-computer-use-win,1311,5,0,3,1,视觉,2026-08-16T19:17:19Z,2026-12-26T18:27:00Z,https://github.com/Yu-tao-Li/dsh-computer-use-win
+active,1,Fei-Craft/DS-Bot,11056,1,0,1,0,工作流,2026-10-07T15:37:36Z,2026-12-27T01:00:49Z,https://github.com/Fei-Craft/DS-Bot
+active,2,nexu-io/opentv,2652,16,0,3,1,工作流,2026-12-14T16:35:31Z,2026-12-27T00:57:46Z,https://github.com/nexu-io/opentv
+active,3,kingcharleslzy-ai/dsh-purge,22202,24,0,3,1,工作流,2026-10-16T07:44:27Z,2026-12-27T00:55:08Z,https://github.com/kingcharleslzy-ai/dsh-purge
+active,4,openartifactsai/open-artifacts,2127,4,0,3,1,视觉,2026-11-17T02:25:25Z,2026-12-27T00:48:03Z,https://github.com/openartifactsai/open-artifacts
+active,5,BotHarness/DeepSeekBot,1137,0,0,,0,工作流,2026-09-16T22:02:12Z,2026-12-27T00:12:01Z,https://github.com/BotHarness/DeepSeekBot
