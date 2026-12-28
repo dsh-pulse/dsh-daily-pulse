@@ -1,6 +1,6 @@
 list,rank,name,stars,delta,is_new,score,verified,category,created,pushed,url
-active,1,kingcharleslzy-ai/dsh-purge,22688,256,0,3,1,工作流,2026-10-16T07:44:27Z,2026-12-28T15:29:35Z,https://github.com/kingcharleslzy-ai/dsh-purge
-active,2,Fei-Craft/DS-Bot,11113,29,0,1,0,工作流,2026-10-07T15:37:36Z,2026-12-28T15:29:12Z,https://github.com/Fei-Craft/DS-Bot
-active,3,dsh-tauri/deepseek-harness-desktop,3751,1,0,3,1,视觉,2026-08-14T02:36:29Z,2026-12-28T15:26:11Z,https://github.com/dsh-tauri/deepseek-harness-desktop
-active,4,ai-timon/timon,1078,1,0,,0,工作流,2026-11-06T17:30:24Z,2026-12-28T15:24:44Z,https://github.com/ai-timon/timon
-active,5,yyh-001/DSH-X,828,5,0,,0,终端,2026-09-03T06:07:15Z,2026-12-28T15:22:07Z,https://github.com/yyh-001/DSH-X
+active,1,Fei-Craft/DS-Bot,11119,6,0,1,0,工作流,2026-10-07T15:37:36Z,2026-12-28T23:24:34Z,https://github.com/Fei-Craft/DS-Bot
+active,2,openartifactsai/open-artifacts,2165,11,0,3,1,视觉,2026-11-17T02:25:25Z,2026-12-28T23:21:20Z,https://github.com/openartifactsai/open-artifacts
+active,3,nexu-io/opentv,2780,10,0,3,1,工作流,2026-12-14T16:35:31Z,2026-12-28T22:54:49Z,https://github.com/nexu-io/opentv
+active,4,awesome-dsh-plugin/awesome-dsh-plugin,27227,2,0,3,1,终端,2026-08-13T13:55:31Z,2026-12-28T22:53:34Z,https://github.com/awesome-dsh-plugin/awesome-dsh-plugin
+active,5,BotHarness/DeepSeekBot,1143,1,0,,0,工作流,2026-09-16T22:02:12Z,2026-12-28T22:35:14Z,https://github.com/BotHarness/DeepSeekBot
