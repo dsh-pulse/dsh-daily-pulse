@@ -1,6 +1,6 @@
 list,rank,name,stars,delta,is_new,score,verified,category,created,pushed,url
-active,1,Fei-Craft/DS-Bot,11119,6,0,1,0,工作流,2026-10-07T15:37:36Z,2026-12-28T23:24:34Z,https://github.com/Fei-Craft/DS-Bot
-active,2,openartifactsai/open-artifacts,2165,11,0,3,1,视觉,2026-11-17T02:25:25Z,2026-12-28T23:21:20Z,https://github.com/openartifactsai/open-artifacts
-active,3,nexu-io/opentv,2780,10,0,3,1,工作流,2026-12-14T16:35:31Z,2026-12-28T22:54:49Z,https://github.com/nexu-io/opentv
-active,4,awesome-dsh-plugin/awesome-dsh-plugin,27227,2,0,3,1,终端,2026-08-13T13:55:31Z,2026-12-28T22:53:34Z,https://github.com/awesome-dsh-plugin/awesome-dsh-plugin
-active,5,BotHarness/DeepSeekBot,1143,1,0,,0,工作流,2026-09-16T22:02:12Z,2026-12-28T22:35:14Z,https://github.com/BotHarness/DeepSeekBot
+active,1,modelgo/dsh-modelgo-provider,1444,0,0,3,1,其他,2026-11-20T04:25:43Z,2026-12-29T04:03:56Z,https://github.com/modelgo/dsh-modelgo-provider
+active,2,nexu-io/opentv,2799,19,0,3,1,工作流,2026-12-14T16:35:31Z,2026-12-29T04:02:16Z,https://github.com/nexu-io/opentv
+active,3,Aisland-SJL/dsh-worktable,935,0,0,,0,工作流,2026-08-16T15:43:27Z,2026-12-29T03:58:47Z,https://github.com/Aisland-SJL/dsh-worktable
+active,4,flizzywine/dsh-tavern,2115,1,0,3,1,视觉,2026-08-16T13:07:23Z,2026-12-29T03:57:39Z,https://github.com/flizzywine/dsh-tavern
+active,5,DDDMUC/dsh-free-search,2896,36,0,3,1,其他,2026-08-14T16:42:17Z,2026-12-29T03:49:52Z,https://github.com/DDDMUC/dsh-free-search
