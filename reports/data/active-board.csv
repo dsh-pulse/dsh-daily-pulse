@@ -1,6 +1,6 @@
 list,rank,name,stars,delta,is_new,score,verified,category,created,pushed,url
-active,1,Fei-Craft/DS-Bot,11179,16,0,1,0,工作流,2026-10-07T15:37:36Z,2026-12-29T21:01:08Z,https://github.com/Fei-Craft/DS-Bot
-active,2,ccch1mneyyy/dsh-TUI,9946,14,0,3,1,视觉,2026-08-13T12:49:31Z,2026-12-29T21:00:29Z,https://github.com/ccch1mneyyy/dsh-TUI
-active,3,nexu-io/opentv,2862,20,0,3,1,工作流,2026-12-14T16:35:31Z,2026-12-29T20:55:31Z,https://github.com/nexu-io/opentv
-active,4,ai-timon/timon,1081,0,0,,0,工作流,2026-11-06T17:30:24Z,2026-12-29T20:55:21Z,https://github.com/ai-timon/timon
-active,5,flizzywine/dsh-tavern,2124,0,0,3,1,视觉,2026-08-16T13:07:23Z,2026-12-29T20:54:50Z,https://github.com/flizzywine/dsh-tavern
+active,1,flizzywine/dsh-tavern,2124,0,0,3,1,视觉,2026-08-16T13:07:23Z,2026-12-30T02:19:48Z,https://github.com/flizzywine/dsh-tavern
+active,2,kingcharleslzy-ai/dsh-purge,23094,49,0,3,1,工作流,2026-10-16T07:44:27Z,2026-12-30T02:18:53Z,https://github.com/kingcharleslzy-ai/dsh-purge
+active,3,Han-1413141/dsh-cost-meter,881,0,0,,0,视觉,2026-08-13T14:57:55Z,2026-12-30T02:17:43Z,https://github.com/Han-1413141/dsh-cost-meter
+active,4,Fei-Craft/DS-Bot,11181,2,0,1,0,工作流,2026-10-07T15:37:36Z,2026-12-30T02:14:33Z,https://github.com/Fei-Craft/DS-Bot
+active,5,ccch1mneyyy/dsh-TUI,9951,5,0,3,1,视觉,2026-08-13T12:49:31Z,2026-12-30T02:13:18Z,https://github.com/ccch1mneyyy/dsh-TUI
