@@ -1,6 +1,6 @@
 list,rank,name,stars,delta,is_new,score,verified,category,created,pushed,url
-active,1,Fei-Craft/DS-Bot,11210,6,0,1,0,工作流,2026-10-07T15:37:36Z,2026-12-30T20:28:07Z,https://github.com/Fei-Craft/DS-Bot
-active,2,Yu-tao-Li/dsh-computer-use-win,1342,1,0,,0,视觉,2026-08-16T19:17:19Z,2026-12-30T20:26:08Z,https://github.com/Yu-tao-Li/dsh-computer-use-win
-active,3,ai-timon/timon,1084,2,0,,0,工作流,2026-11-06T17:30:24Z,2026-12-30T20:19:29Z,https://github.com/ai-timon/timon
-active,4,awesome-dsh-plugin/awesome-dsh-plugin,27315,7,0,3,1,终端,2026-08-13T13:55:31Z,2026-12-30T20:08:05Z,https://github.com/awesome-dsh-plugin/awesome-dsh-plugin
-active,5,openartifactsai/open-artifacts,2355,13,0,3,1,视觉,2026-11-17T02:25:25Z,2026-12-30T20:04:08Z,https://github.com/openartifactsai/open-artifacts
+active,1,Fei-Craft/DS-Bot,11212,2,0,1,0,工作流,2026-10-07T15:37:36Z,2026-12-31T02:04:11Z,https://github.com/Fei-Craft/DS-Bot
+active,2,Han-1413141/dsh-cost-meter,885,0,0,,0,视觉,2026-08-13T14:57:55Z,2026-12-31T02:01:34Z,https://github.com/Han-1413141/dsh-cost-meter
+active,3,openartifactsai/open-artifacts,2357,2,0,3,1,视觉,2026-11-17T02:25:25Z,2026-12-31T01:47:12Z,https://github.com/openartifactsai/open-artifacts
+active,4,ThinkFlowLab/OpenDirector,1459,7,0,3,1,工作流,2026-10-26T12:41:27Z,2026-12-31T01:39:19Z,https://github.com/ThinkFlowLab/OpenDirector
+active,5,acryldev/acryl,864,0,0,,0,视觉,2026-08-25T15:53:56Z,2026-12-31T01:37:31Z,https://github.com/acryldev/acryl
