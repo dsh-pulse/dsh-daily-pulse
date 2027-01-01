@@ -1,6 +1,6 @@
 list,rank,name,stars,delta,is_new,score,verified,category,created,pushed,url
-active,1,flizzywine/dsh-tavern,2136,1,0,3,1,视觉,2026-08-16T13:07:23Z,2027-01-01T02:18:36Z,https://github.com/flizzywine/dsh-tavern
-active,2,BotHarness/DeepSeekBot,1150,0,0,,0,工作流,2026-09-16T22:02:12Z,2027-01-01T02:15:19Z,https://github.com/BotHarness/DeepSeekBot
-active,3,ccch1mneyyy/dsh-TUI,10002,3,0,3,1,视觉,2026-08-13T12:49:31Z,2027-01-01T02:14:39Z,https://github.com/ccch1mneyyy/dsh-TUI
-active,4,liguobao/ds-harness-remote,5431,4,0,3,1,终端,2026-08-14T15:33:53Z,2027-01-01T02:13:34Z,https://github.com/liguobao/ds-harness-remote
-active,5,awesome-dsh-plugin/awesome-dsh-plugin,27350,3,0,3,1,终端,2026-08-13T13:55:31Z,2027-01-01T01:57:47Z,https://github.com/awesome-dsh-plugin/awesome-dsh-plugin
+active,1,Han-1413141/dsh-cost-meter,893,6,0,,0,视觉,2026-08-13T14:57:55Z,2027-01-01T14:27:34Z,https://github.com/Han-1413141/dsh-cost-meter
+active,2,SenmuuuuW/dsh-Grind,1125,291,0,,0,其他,2026-12-25T02:58:40Z,2027-01-01T14:24:42Z,https://github.com/SenmuuuuW/dsh-Grind
+active,3,ccch1mneyyy/dsh-TUI,10014,12,0,3,1,视觉,2026-08-13T12:49:31Z,2027-01-01T14:22:43Z,https://github.com/ccch1mneyyy/dsh-TUI
+active,4,kingcharleslzy-ai/dsh-purge,23853,157,0,3,1,工作流,2026-10-16T07:44:27Z,2027-01-01T14:18:59Z,https://github.com/kingcharleslzy-ai/dsh-purge
+active,5,dsh-tauri/deepseek-harness-desktop,3782,3,0,3,1,视觉,2026-08-14T02:36:29Z,2027-01-01T14:17:28Z,https://github.com/dsh-tauri/deepseek-harness-desktop
